@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0f3d2e">
+<meta name="claude:search" content="Página de Natal 2026 com a lista de compras da ceia e o controle de gastos, em formato de cupom fiscal: total pago, divisão por loja, cupons detalhados com preços, as pessoas da ceia, itens comprados e o que ainda falta. Visual natalino em verde pinheiro, vermelho e dourado, com luzinhas no topo.">
+<title>Natal 2026 · compras e despesas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Fraunces:opsz,wght@9..144,700;9..144,900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#0f3d2e;
+  --ground-deep:#0a2d22;
+  --snow:#f7f3ea;
+  --paper:#fbf8f0;
+  --ink:#17231e;
+  --muted:#586a60;
+  --muted-lt:#b9cfc3;
+  --pine:#1f5a41;
+  --cran:#b3243a;
+  --cran-lt:#ff8f9b;
+  --gold:#d6ae59;
+  --line:rgba(23,35,30,.16);
+  --line-lt:rgba(247,243,234,.2);
+  --display:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--ground)}
+body{
+  margin:0;background:var(--ground);color:var(--snow);
+  font-family:var(--sans);font-size:17px;line-height:1.5;
+}
+main{max-width:680px;margin:0 auto;padding:88px 20px 0}
+h1,h2{margin:0}
+ul{list-style:none;margin:0;padding:0}
+small{font-size:.8em}
+
+/* ---------- luzes ---------- */
+.luzes{position:absolute;top:0;left:0;right:0;height:60px;overflow:hidden;pointer-events:none}
+.luzes svg{display:block;width:100%;height:60px}
+.luzes .fio{fill:none;stroke:#3f8a69;stroke-width:1.8}
+.luzes .soq{fill:#2a6a50}
+.luzes .halo{opacity:.2}
+.luzes .l{animation:pisca 3.2s ease-in-out infinite}
+.luzes .l:nth-of-type(2n){animation-delay:-.8s}
+.luzes .l:nth-of-type(3n){animation-delay:-1.7s}
+.luzes .l:nth-of-type(5n){animation-delay:-2.4s}
+@keyframes pisca{0%,100%{opacity:1}50%{opacity:.55}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- topo ---------- */
+.topo{padding:0 0 30px}
+.dia{margin:0 0 12px;font-size:16px;color:var(--gold);font-weight:600}
+h1{
+  font-family:var(--display);font-weight:900;color:var(--snow);
+  font-size:clamp(76px,23vw,158px);line-height:.86;letter-spacing:-.025em;
+  font-variation-settings:"opsz" 144;
+}
+.topo .sub{margin:22px 0 0;max-width:28ch;font-size:20px;color:var(--snow)}
+
+/* ---------- cupom (resumo) ---------- */
+.cupom{
+  position:relative;background:var(--paper);color:var(--ink);
+  padding:34px 22px 34px;margin-top:6px;
+  filter:drop-shadow(0 12px 22px rgba(0,0,0,.35));
+}
+.cupom::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:9px;
+  background:repeating-linear-gradient(135deg,var(--cran) 0 10px,var(--paper) 10px 20px);
+}
+.cupom::after{
+  content:"";position:absolute;left:0;right:0;bottom:-11px;height:12px;
+  background:
+    linear-gradient(135deg,var(--paper) 25%,transparent 25%) -6px 0/12px 12px,
+    linear-gradient(225deg,var(--paper) 25%,transparent 25%) -6px 0/12px 12px;
+}
+.cupom h2{font-family:var(--display);font-size:25px;font-weight:700;margin-bottom:16px;color:var(--ink)}
+.barra{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--line);margin-bottom:20px}
+.barra span{display:block;height:100%}
+.s1{background:var(--pine)}
+.s2{background:var(--cran)}
+.s3{background:var(--gold)}
+.resumo{font-family:var(--mono);font-size:14.5px}
+.resumo li,.r{display:flex;align-items:baseline;gap:8px;padding:5px 0}
+.d{flex:1;min-width:12px;border-bottom:1.5px dotted rgba(23,35,30,.4);transform:translateY(-3px)}
+.resumo b,.r b{font-weight:500;white-space:nowrap}
+.resumo .g{font-weight:500;padding-top:11px}
+.resumo .sub{padding-left:26px;color:var(--muted);font-size:13px;padding-top:2px;padding-bottom:2px}
+.m{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:10px;vertical-align:-1px}
+.total{display:block;margin:22px 0 0;padding-top:16px;border-top:2px dashed var(--ink)}
+.total span{display:block;font-weight:700;font-size:19px;margin-bottom:6px}
+.total b{
+  display:block;font-family:var(--display);font-weight:900;color:var(--cran);
+  letter-spacing:-.03em;line-height:1;font-size:clamp(52px,16vw,88px);
+  font-variation-settings:"opsz" 144;
+}
+.total small{font-family:var(--sans);font-size:.3em;font-weight:700;letter-spacing:0;margin-right:6px}
+.pe{margin:14px 0 0;font-size:14px;color:var(--muted)}
+
+/* ---------- blocos ---------- */
+.bloco{margin-top:60px}
+.bloco h2{font-family:var(--display);font-size:clamp(27px,7vw,36px);font-weight:700;line-height:1.1;margin-bottom:18px;color:var(--snow)}
+.dica,.leg{margin:-8px 0 16px;color:var(--muted-lt);font-size:15px}
+.leg{margin:14px 0 0}
+
+/* pessoas */
+.pessoas{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.pessoas li{padding:9px 0;border-bottom:1px solid var(--line-lt);font-weight:600;font-size:18px}
+
+/* progresso */
+.grade{display:flex;flex-wrap:wrap;gap:5px}
+.q{width:17px;height:17px;border-radius:4px;border:2px solid var(--cran-lt);background:transparent}
+.q.ok{background:var(--gold);border-color:var(--gold)}
+
+/* falta */
+.falta li{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid var(--line-lt)}
+.falta .chk{flex:none;width:22px;height:22px;border:2px solid var(--gold);border-radius:5px}
+.falta .n{flex:1;font-weight:600;font-size:18px}
+.falta b{font-family:var(--mono);font-weight:500;font-size:14px;color:var(--muted-lt)}
+
+/* cupons e listas expansíveis */
+.slip{background:var(--paper);color:var(--ink);border-radius:6px;margin-bottom:12px;box-shadow:0 3px 0 rgba(0,0,0,.25)}
+.slip summary{
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:16px 18px;cursor:pointer;list-style:none;
+}
+.slip summary::-webkit-details-marker{display:none}
+.slip summary::after{
+  content:"";flex:none;width:9px;height:9px;margin-left:2px;
+  border-right:2.5px solid var(--ink);border-bottom:2.5px solid var(--ink);
+  transform:rotate(45deg) translateY(-3px);transition:transform .15s;
+}
+.slip[open] summary::after{transform:rotate(225deg) translate(-2px,-1px)}
+.slip summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+.slip .t{flex:1;font-weight:700;font-size:18px;line-height:1.25}
+.slip .t small{display:block;margin-top:2px;font-weight:400;font-size:13.5px;color:var(--muted)}
+.slip .v{font-family:var(--mono);font-weight:500;font-size:15px;white-space:nowrap}
+.corpo{padding:4px 18px 20px;border-top:2px dashed var(--line);font-family:var(--mono);font-size:13px}
+.itens li{display:flex;align-items:baseline;gap:8px;padding:9px 0 3px}
+.itens .n{max-width:72%}
+.itens .n small{display:block;margin-top:1px;color:var(--muted);font-size:11.5px}
+.itens b{font-weight:500;white-space:nowrap}
+.corpo .r{padding:3px 0}
+.corpo .r:first-of-type{margin-top:14px}
+.r.desc b,.r.desc span{color:var(--pine)}
+.r.fim{margin-top:6px;padding-top:12px;border-top:2px dashed var(--ink);font-size:15px}
+.r.fim b{font-weight:500}
+.nota{margin:14px 0 6px;font-family:var(--sans);font-size:15px;color:var(--muted)}
+
+/* lista completa */
+.lista ul{padding:2px 18px 16px;border-top:2px dashed var(--line)}
+.chk-lista li{display:flex;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.chk-lista li:last-child{border-bottom:0}
+.mk{flex:none;width:16px;height:16px;margin-top:5px;border-radius:50%;border:2px solid var(--cran)}
+.ok .mk{background:var(--pine);border-color:var(--pine);position:relative}
+.ok .mk::after{
+  content:"";position:absolute;left:3.5px;top:1px;width:4px;height:7px;
+  border-right:2px solid var(--paper);border-bottom:2px solid var(--paper);transform:rotate(40deg);
+}
+.chk-lista .n{flex:1;font-weight:600}
+.chk-lista .n small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+.chk-lista b{font-family:var(--mono);font-weight:500;font-size:13.5px;color:var(--muted);white-space:nowrap;padding-top:2px}
+.pend .n{color:var(--cran)}
+
+/* observações */
+.obs li{padding:10px 0 10px 20px;border-bottom:1px solid var(--line-lt);position:relative;font-size:16px}
+.obs li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;border-radius:2px;background:var(--gold);transform:rotate(45deg)}
+
+.pe-pag{margin:48px 0 0;font-size:14px;color:var(--muted-lt);max-width:52ch}
+.pe-pag p{margin:0}
+
+/* ---------- floresta e neve ---------- */
+.floresta{margin-top:30px;line-height:0}
+.floresta svg{display:block;width:100%;height:auto}
+
+@media (min-width:700px){
+  body{font-size:18px}
+  main{padding-top:110px}
+  .luzes,.luzes svg{height:78px}
+  .cupom{padding:40px 36px 42px}
+  .resumo{font-size:15.5px}
+  .corpo{font-size:14px}
+}
+
+.porpessoa{margin:18px 0 0;padding:14px 16px;background:var(--ground);color:var(--snow);border-radius:8px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.porpessoa span{font-weight:700;font-size:17px;flex:1 0 100%}
+.porpessoa b{font-family:var(--display);font-weight:900;font-size:clamp(34px,10vw,48px);line-height:1;color:var(--gold);letter-spacing:-.02em}
+.porpessoa small{font-family:var(--sans);font-size:.4em;font-weight:700;margin-right:5px}
+.porpessoa em{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--muted-lt)}
+
+</style>
+</head>
+<body>
+<div class="luzes" aria-hidden="true"><svg viewBox="0 0 720 60" preserveAspectRatio="xMidYMin slice"><path class="fio" d="M0 8 Q36 36 72 8 M72 8 Q108 36 144 8 M144 8 Q180 36 216 8 M216 8 Q252 36 288 8 M288 8 Q324 36 360 8 M360 8 Q396 36 432 8 M432 8 Q468 36 504 8 M504 8 Q540 36 576 8 M576 8 Q612 36 648 8 M648 8 Q684 36 720 8"/><g class="l"><rect class="soq" x="19.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="21.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="21.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="48.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="50.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="50.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="91.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="93.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="93.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="120.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="122.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="122.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="163.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="165.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="165.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="192.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="194.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="194.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="235.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="237.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="237.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="264.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="266.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="266.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="307.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="309.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="309.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="336.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="338.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="338.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="379.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="381.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="381.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="408.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="410.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="410.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="451.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="453.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="453.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="480.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="482.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="482.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="523.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="525.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="525.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="552.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="554.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="554.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="595.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="597.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="597.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="624.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="626.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="626.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="667.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="669.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="669.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="696.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="698.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="698.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g></svg></div>
+<main>
+<header class="topo">
+  <p class="dia">Compras de 21 de dezembro</p>
+  <h1>Natal<br>2026</h1>
+  <p class="sub">Ceia, compras e contas: quanto saiu, onde e o que ainda falta.</p>
+</header>
+
+<section class="cupom" aria-labelledby="resumo">
+  <h2 id="resumo">Resumo das contas</h2>
+  <div class="barra" role="img" aria-label="Divisão do gasto: Casa do Bacalhau 15%, Ceasa 38%, Mercado 47%">
+    <span style="width:15.27%" class="s1"></span><span style="width:37.76%" class="s2"></span><span style="width:46.98%" class="s3"></span>
+  </div>
+  <ul class="resumo">
+    <li class="g"><span><em class="m s1"></em>Casa do Bacalhau</span><i class="d"></i><b>130,00</b></li>
+    <li class="g"><span><em class="m s2"></em>Ceasa</span><i class="d"></i><b>321,50</b></li>
+    <li class="sub"><span>Fortin dos Doces e Cereais</span><i class="d"></i><b>209,80</b></li>
+    <li class="sub"><span>Gerbral Cerealista</span><i class="d"></i><b>58,00</b></li>
+    <li class="sub"><span>Shalom Embalagens</span><i class="d"></i><b>38,25</b></li>
+    <li class="sub"><span>RP Descartáveis</span><i class="d"></i><b>15,45</b></li>
+    <li class="g"><span><em class="m s3"></em>Mercado</span><i class="d"></i><b>400,01</b></li>
+  </ul>
+  <p class="total"><span>Total pago</span><b><small>R$</small> 851,51</b></p>
+  <p class="porpessoa"><span>Por pessoa</span><b><small>R$</small> 77,41</b><em>851,51 ÷ 11 pessoas</em></p>
+  <p class="pe">Hortifruti ainda não entrou na conta.</p>
+</section>
+
+<section class="bloco" aria-labelledby="quem">
+  <h2 id="quem">11 pessoas na ceia</h2>
+  <ul class="pessoas"><li>Cristina</li><li>Jefferson</li><li>Tatiane</li><li>Márcia</li><li>Joyce</li><li>Renato</li><li>Jean</li><li>Rayane</li><li>Natália</li><li>Jorge Miguel</li><li>Nina</li></ul>
+</section>
+
+<section class="bloco" aria-labelledby="prog">
+  <h2 id="prog">43 de 57 itens comprados</h2>
+  <div class="grade" role="img" aria-label="43 itens comprados e 14 pendentes"><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q ok"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span><span class="q"></span></div>
+  <p class="leg">Cada quadrado é um item da lista. Faltam 14, todos do Hortifruti.</p>
+</section>
+
+<section class="bloco" aria-labelledby="falta">
+  <h2 id="falta">O que falta comprar</h2>
+  <ul class="falta"><li><span class="chk"></span><span class="n">Cebola</span><b>1,5 kg</b></li><li><span class="chk"></span><span class="n">Cenoura</span><b>1,5 kg</b></li><li><span class="chk"></span><span class="n">Batata</span><b>1 kg</b></li><li><span class="chk"></span><span class="n">Ovos</span><b>2 cartelas de 20</b></li><li><span class="chk"></span><span class="n">Cheiro-verde</span><b>2 maços</b></li><li><span class="chk"></span><span class="n">Coentro</span><b>4 maços</b></li><li><span class="chk"></span><span class="n">Couve</span><b>2 maços</b></li><li><span class="chk"></span><span class="n">Pimentão vermelho</span><b>1</b></li><li><span class="chk"></span><span class="n">Pimentão amarelo</span><b>1</b></li><li><span class="chk"></span><span class="n">Pimentão verde</span><b>1</b></li><li><span class="chk"></span><span class="n">Alho roxo</span><b>1 cabeça</b></li><li><span class="chk"></span><span class="n">Ameixa</span><b>2 kg</b></li><li><span class="chk"></span><span class="n">Uva rosada</span><b>2 bandejas</b></li><li><span class="chk"></span><span class="n">Melancia</span><b>1 pedaço</b></li></ul>
+</section>
+<section class="bloco" aria-labelledby="lojas">
+  <h2 id="lojas">Cupom por cupom</h2>
+  <p class="dica">Toque em uma loja para ver os itens e os preços.</p>
+  <details class="slip">
+<summary><span class="t">Mercado<small>21/12, 15h09 · 27 produtos, 47 itens</small></span><span class="v">R$ 400,01</span></summary>
+<div class="corpo"><ul class="itens"><li><span class="n">Arroz branco Blue Ville 1 kg<small>1 × R$ 4,79</small></span><i class="d"></i><b>4,79</b></li>
+<li><span class="n">Sal refinado Ita 1 kg<small>2 × R$ 3,45</small></span><i class="d"></i><b>6,90</b></li>
+<li><span class="n">Maionese Soya caseira, sachê 1 kg<small>1 × R$ 11,99</small></span><i class="d"></i><b>11,99</b></li>
+<li><span class="n">Farofa Bom Gosto costelinha defumada 900 g<small>1 × R$ 19,80</small></span><i class="d"></i><b>19,80</b></li>
+<li><span class="n">Presunto Perdigão cozido (granel)<small>0,262 kg × R$ 31,90</small></span><i class="d"></i><b>8,36</b></li>
+<li><span class="n">Batata palha Paraíso 80 g<small>2 × R$ 3,25</small></span><i class="d"></i><b>6,50</b></li>
+<li><span class="n">Toalha de papel Absoluto, 120 folhas<small>1 × R$ 4,49</small></span><i class="d"></i><b>4,49</b></li>
+<li><span class="n">Salame Majestade (granel)<small>0,568 kg × R$ 79,90</small></span><i class="d"></i><b>45,38</b></li>
+<li><span class="n">Leite integral Itambé 1 L<small>4 × R$ 4,99</small></span><i class="d"></i><b>19,96</b></li>
+<li><span class="n">Óleo de soja Soya 900 ml<small>4 × R$ 7,99</small></span><i class="d"></i><b>31,96</b></li>
+<li><span class="n">Massa fresca para pastel Grossoni 400 g<small>6 × R$ 5,99</small></span><i class="d"></i><b>35,94</b></li>
+<li><span class="n">Açúcar refinado Guarani 1 kg<small>2 × R$ 3,75</small></span><i class="d"></i><b>7,50</b></li>
+<li><span class="n">Vinagre de álcool Único 750 ml<small>1 × R$ 2,28</small></span><i class="d"></i><b>2,28</b></li>
+<li><span class="n">Azeite extra virgem Pôr do Arieiro 500 ml<small>2 × R$ 19,95</small></span><i class="d"></i><b>39,90</b></li>
+<li><span class="n">Amido de milho Kimino 200 g<small>1 × R$ 3,98</small></span><i class="d"></i><b>3,98</b></li>
+<li><span class="n">Ervilha Predilecta 170 g<small>1 × R$ 3,25</small></span><i class="d"></i><b>3,25</b></li>
+<li><span class="n">Milho verde Predilecta 170 g<small>1 × R$ 2,95</small></span><i class="d"></i><b>2,95</b></li>
+<li><span class="n">Leite condensado Moça 395 g<small>6 × R$ 8,98</small></span><i class="d"></i><b>53,88</b></li>
+<li><span class="n">Creme de leite Glória 200 g<small>3 × R$ 3,19</small></span><i class="d"></i><b>9,57</b></li>
+<li><span class="n">Aroma de baunilha Tempemar 30 ml<small>1 × R$ 5,28</small></span><i class="d"></i><b>5,28</b></li>
+<li><span class="n">Biscoito de maisena Piraquê 175 g<small>2 × R$ 3,59</small></span><i class="d"></i><b>7,18</b></li>
+<li><span class="n">Canela moída Crowne 30 g<small>1 × R$ 7,99</small></span><i class="d"></i><b>7,99</b></li>
+<li><span class="n">Guaraná Antarctica 3 L<small>1 × R$ 12,49</small></span><i class="d"></i><b>12,49</b></li>
+<li><span class="n">Coca-Cola 3 L<small>2 × R$ 12,49</small></span><i class="d"></i><b>24,98</b></li>
+<li><span class="n">Sukita 2 L<small>1 × R$ 6,89</small></span><i class="d"></i><b>6,89</b></li>
+<li><span class="n">Sukita uva 2 L<small>1 × R$ 6,89</small></span><i class="d"></i><b>6,89</b></li>
+<li><span class="n">Pão de rabanada Mundial (2 pães)<small>0,786 kg × R$ 21,90</small></span><i class="d"></i><b>17,21</b></li></ul><div class="r"><span>Valor total</span><i class="d"></i><b>408,29</b></div><div class="r desc"><span>Desconto</span><i class="d"></i><b>− 8,28</b></div><div class="r fim"><span>Valor pago</span><i class="d"></i><b>400,01</b></div></div></details><details class="slip">
+<summary><span class="t">Casa do Bacalhau<small>21/12 · bacalhau e bolinho de bacalhau</small></span><span class="v">R$ 130,00</span></summary>
+<div class="corpo"><p class="nota">O valor foi informado sem o cupom detalhado.</p><div class="r fim"><span>Valor pago</span><i class="d"></i><b>130,00</b></div></div></details><details class="slip">
+<summary><span class="t">Fortin dos Doces e Cereais<small>Ceasa · 21/12, 13h51</small></span><span class="v">R$ 209,80</span></summary>
+<div class="corpo"><ul class="itens"><li><span class="n">Acém bovino<small>1,250 kg × R$ 30,99</small></span><i class="d"></i><b>38,74</b></li>
+<li><span class="n">Filé de peito de frango Lar<small>1,692 kg × R$ 16,99</small></span><i class="d"></i><b>28,75</b></li>
+<li><span class="n">Azeitona verde sem caroço<small>0,998 kg × R$ 29,99</small></span><i class="d"></i><b>29,93</b></li>
+<li><span class="n">Azeitona preta inteira<small>1,020 kg × R$ 30,99</small></span><i class="d"></i><b>31,61</b></li>
+<li><span class="n">Ovo de codorna Loureiro 900 g<small>1 × R$ 28,99</small></span><i class="d"></i><b>28,99</b></li>
+<li><span class="n">Bacon em pedaço<small>0,216 kg × R$ 24,99</small></span><i class="d"></i><b>5,40</b></li>
+<li><span class="n">Queijo prato fatiado<small>0,482 kg × R$ 38,99</small></span><i class="d"></i><b>18,79</b></li>
+<li><span class="n">Queijo minas frescal Caetés<small>1,104 kg × R$ 24,99</small></span><i class="d"></i><b>27,59</b></li></ul><div class="r"><span>Total do cupom</span><i class="d"></i><b>223,14</b></div><div class="r desc"><span>Queijo minas de fora (abatido)</span><i class="d"></i><b>− 13,34</b></div><div class="r fim"><span>Valor considerado</span><i class="d"></i><b>209,80</b></div></div></details><details class="slip">
+<summary><span class="t">Gerbral Cerealista<small>Ceasa · alho, palmito, páprica, curry e lemon pepper</small></span><span class="v">R$ 58,00</span></summary>
+<div class="corpo"><p class="nota">O comprovante da maquininha não lista os itens, só o valor.</p><div class="r fim"><span>Valor pago</span><i class="d"></i><b>58,00</b></div></div></details><details class="slip">
+<summary><span class="t">Shalom Embalagens<small>Ceasa · 21/12, 13h04</small></span><span class="v">R$ 38,25</span></summary>
+<div class="corpo"><ul class="itens"><li><span class="n">Assadeira de alumínio oval 7,5 L Mello<small>2 × R$ 7,10</small></span><i class="d"></i><b>14,20</b></li>
+<li><span class="n">Bandeja assadeira retangular 3 L Mello<small>4 × R$ 3,99</small></span><i class="d"></i><b>15,96</b></li>
+<li><span class="n">Bandeja laminada nº 4 Deskart<small>2 × R$ 1,90</small></span><i class="d"></i><b>3,80</b></li>
+<li><span class="n">Bandeja laminada nº 5 Deskart<small>1 × R$ 2,30</small></span><i class="d"></i><b>2,30</b></li>
+<li><span class="n">Guardanapo crepado 18×20 Fortypel, 100 un<small>1 × R$ 1,99</small></span><i class="d"></i><b>1,99</b></li></ul><div class="r fim"><span>Valor pago</span><i class="d"></i><b>38,25</b></div></div></details><details class="slip">
+<summary><span class="t">RP Descartáveis<small>Ceasa · 21/12, 13h20</small></span><span class="v">R$ 15,45</span></summary>
+<div class="corpo"><ul class="itens"><li><span class="n">Prato 23 cm fundo Zettapack, 10 un<small>1 × R$ 3,35</small></span><i class="d"></i><b>3,35</b></li>
+<li><span class="n">Prato 23 cm raso Zettapack, 10 un<small>2 × R$ 3,30</small></span><i class="d"></i><b>6,60</b></li>
+<li><span class="n">Prato 26 cm 3D (petisqueira) Copoplast, 10 un<small>1 × R$ 5,50</small></span><i class="d"></i><b>5,50</b></li></ul><div class="r fim"><span>Valor pago</span><i class="d"></i><b>15,45</b></div></div></details>
+</section>
+<section class="bloco" aria-labelledby="lc">
+  <h2 id="lc">Lista completa</h2>
+  <details class="slip lista"><summary><span class="t">Casa do Bacalhau<small>2 de 2 comprados</small></span></summary><ul class="chk-lista"><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Bolinho de bacalhau (já pronto)</span><b>2 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Bacalhau</span><b>2 kg</b></li></ul></details>
+<details class="slip lista"><summary><span class="t">Ceasa<small>12 de 12 comprados</small></span></summary><ul class="chk-lista"><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Carne moída<small>comprou 1,25 kg de acém</small></span><b>1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Queijo minas</span><b>1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Queijo prato</span><b>500 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Azeitona verde sem caroço</span><b>1,1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Azeitona preta sem caroço</span><b>1,1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Ovo de codorna</span><b>900 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Filé de frango</span><b>1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Lemon pepper</span><b>300 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Curry</span><b>100 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Páprica defumada</span><b>100 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Alho</span><b>1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Travessa de alumínio</span><b>9</b></li></ul></details>
+<details class="slip lista"><summary><span class="t">Hortifruti<small>0 de 14 comprados</small></span></summary><ul class="chk-lista"><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Cebola</span><b>1,5 kg</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Cenoura</span><b>1,5 kg</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Batata</span><b>1 kg</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Ovos</span><b>2 cartelas de 20</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Cheiro-verde</span><b>2 maços</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Coentro</span><b>4 maços</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Couve</span><b>2 maços</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Pimentão vermelho</span><b>1</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Pimentão amarelo</span><b>1</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Pimentão verde</span><b>1</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Alho roxo</span><b>1 cabeça</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Ameixa</span><b>2 kg</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Uva rosada</span><b>2 bandejas</b></li><li class="pend"><span class="mk" aria-hidden="true"></span><span class="n">Melancia</span><b>1 pedaço</b></li></ul></details>
+<details class="slip lista"><summary><span class="t">Mercado<small>24 de 24 comprados</small></span></summary><ul class="chk-lista"><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Leite integral</span><b>4 L</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Leite condensado</span><b>6 latas</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Creme de leite</span><b>3 caixinhas</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Açúcar</span><b>2 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Massa de pastel</span><b>6</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Pão de rabanada</span><b>2</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Canela</span><b>1 vidro</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Amido de milho</span><b>1 caixa</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Essência de baunilha</span><b>1 frasco</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Biscoito de maisena<small>comprou 2</small></span><b>1 pacote</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Azeite<small>comprou 2</small></span><b>1 vidro</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Maionese</span><b>1 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Batata palha<small>comprou 160 g</small></span><b>150 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Farofa pronta</span><b>1 pacote</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Arroz branco<small>1 kg neste cupom</small></span><b>2 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Vinagre</span><b>1 vidro</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Óleo<small>3,6 L neste cupom</small></span><b>4 L</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Sal</span><b>2 kg</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Papel toalha<small>1 unidade de 120 folhas neste cupom</small></span><b>1 pacote com 2 rolos</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Refrigerante</span><b>5 unidades</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Milho</span><b>1 lata</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Ervilha</span><b>1 lata</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Presunto<small>comprou 262 g</small></span><b>200 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Salame<small>568 g neste cupom</small></span><b>800 g</b></li></ul></details>
+<details class="slip lista"><summary><span class="t">Fora da lista original<small>5 de 5 comprados</small></span></summary><ul class="chk-lista"><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Palmito</span></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Bacon</span><b>216 g</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Guardanapo</span><b>100 un</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Prato descartável 23 cm</span><b>30</b></li><li class="ok"><span class="mk" aria-hidden="true"></span><span class="n">Petisqueira descartável</span><b>10</b></li></ul></details>
+</section>
+
+<section class="bloco" aria-labelledby="obs">
+  <h2 id="obs">Diferenças em relação à lista</h2>
+  <ul class="obs">
+    <li>Arroz: 1 kg neste cupom, lista pedia 2 kg.</li>
+    <li>Salame: 568 g, lista pedia 800 g.</li>
+    <li>Óleo: 4 frascos de 900 ml (3,6 L), lista pedia 4 L.</li>
+    <li>Azeite e biscoito de maisena: comprou 2 de cada, lista tinha 1.</li>
+    <li>Papel toalha: 1 unidade de 120 folhas, lista pedia 1 pacote com 2 rolos.</li>
+    <li>Travessas de alumínio: 9 compradas, lista tinha 10.</li>
+    <li>Azeitona preta: o cupom diz "inteira", a lista pedia sem caroço.</li>
+    <li>Queijo minas de R$ 13,34 (0,534 kg) é de fora e foi abatido da conta.</li>
+  </ul>
+</section>
+<footer class="pe-pag">
+  <p>Valores conforme os cupons fiscais e comprovantes das maquininhas. As fotos dos cupons ficam fora desta página porque mostram CPF e dados de cartão.</p>
+</footer>
+</main>
+<div class="floresta" aria-hidden="true"><svg viewBox="0 0 720 130" preserveAspectRatio="xMidYMax meet"><g fill="#0a2d22"><polygon points="30,61.0 -8.5,96.0 68.5,96.0"/><polygon points="30,41.4 0.7,80.6 59.3,80.6"/><polygon points="30,26 10.0,64.5 50.0,64.5"/></g><g fill="#134a37"><polygon points="78,54.0 27.4,100.0 128.6,100.0"/><polygon points="78,28.2 39.5,79.8 116.5,79.8"/><polygon points="78,8 51.7,58.6 104.3,58.6"/></g><g fill="#0a2d22"><polygon points="130,64.0 94.8,96.0 165.2,96.0"/><polygon points="130,46.1 103.2,81.9 156.8,81.9"/><polygon points="130,32 111.7,67.2 148.3,67.2"/></g><g fill="#134a37"><polygon points="190,50.0 135.0,100.0 245.0,100.0"/><polygon points="190,22.0 148.2,78.0 231.8,78.0"/><polygon points="190,0 161.4,55.0 218.6,55.0"/></g><g fill="#0a2d22"><polygon points="245,60.0 205.4,96.0 284.6,96.0"/><polygon points="245,39.8 214.9,80.2 275.1,80.2"/><polygon points="245,24 224.4,63.6 265.6,63.6"/></g><g fill="#134a37"><polygon points="300,56.0 251.6,100.0 348.4,100.0"/><polygon points="300,31.4 263.2,80.6 336.8,80.6"/><polygon points="300,12 274.8,60.4 325.2,60.4"/></g><g fill="#0a2d22"><polygon points="360,66.0 327.0,96.0 393.0,96.0"/><polygon points="360,49.2 334.9,82.8 385.1,82.8"/><polygon points="360,36 342.8,69.0 377.2,69.0"/></g><g fill="#134a37"><polygon points="420,52.0 367.2,100.0 472.8,100.0"/><polygon points="420,25.1 379.9,78.9 460.1,78.9"/><polygon points="420,4 392.5,56.8 447.5,56.8"/></g><g fill="#0a2d22"><polygon points="480,61.0 441.5,96.0 518.5,96.0"/><polygon points="480,41.4 450.7,80.6 509.3,80.6"/><polygon points="480,26 460.0,64.5 500.0,64.5"/></g><g fill="#134a37"><polygon points="540,55.0 490.5,100.0 589.5,100.0"/><polygon points="540,29.8 502.4,80.2 577.6,80.2"/><polygon points="540,10 514.3,59.5 565.7,59.5"/></g><g fill="#0a2d22"><polygon points="600,63.0 563.7,96.0 636.3,96.0"/><polygon points="600,44.5 572.4,81.5 627.6,81.5"/><polygon points="600,30 581.1,66.3 618.9,66.3"/></g><g fill="#134a37"><polygon points="655,51.0 601.1,100.0 708.9,100.0"/><polygon points="655,23.6 614.0,78.4 696.0,78.4"/><polygon points="655,2 627.0,55.9 683.0,55.9"/></g><g fill="#0a2d22"><polygon points="703,65.0 668.9,96.0 737.1,96.0"/><polygon points="703,47.6 677.1,82.4 728.9,82.4"/><polygon points="703,34 685.3,68.1 720.7,68.1"/></g><path d="M0 98 Q45 88 90 97 T180 96 T270 98 T360 95 T450 98 T540 96 T630 98 T720 95 V130 H0 Z" fill="#f7f3ea"/></svg></div>
+</body>
+</html>
