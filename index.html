@@ -193,9 +193,38 @@ h1{
 .porpessoa small{font-family:var(--sans);font-size:.4em;font-weight:700;margin-right:5px}
 .porpessoa em{font-style:normal;font-family:var(--mono);font-size:13px;color:var(--muted-lt)}
 
+.pe b{color:var(--cran);font-weight:700}
+.aviso-chk{position:absolute;opacity:0;pointer-events:none}
+.aviso-chk:checked ~ .aviso{display:none}
+.aviso{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;padding:20px}
+.aviso-fundo{position:absolute;inset:0;background:rgba(5,22,16,.78)}
+.aviso-caixa{
+  position:relative;width:100%;max-width:420px;background:var(--paper);color:var(--ink);
+  border-radius:12px;padding:30px 24px 26px;text-align:center;
+  border:4px solid var(--cran);box-shadow:0 0 0 4px var(--gold),0 24px 60px rgba(0,0,0,.5);
+  animation:aviso-in .25s ease-out;
+}
+@keyframes aviso-in{from{transform:scale(.94);opacity:0}to{transform:none;opacity:1}}
+.aviso-sel{display:inline-block;margin:0 0 14px;padding:4px 14px;border-radius:99px;background:var(--cran);color:#fff;font-weight:800;font-size:15px}
+.aviso-caixa h2{font-family:var(--display);font-weight:900;font-size:clamp(28px,8vw,36px);line-height:1.08;margin:0 0 12px;color:var(--ink)}
+.aviso-caixa p{margin:0 0 22px;font-size:17px;line-height:1.45}
+.aviso-caixa .aviso-sel{margin:0 0 14px;font-size:15px;color:#fff}
+.aviso-btn{display:block;padding:15px 20px;border-radius:10px;background:var(--pine);color:#fff;font-weight:800;font-size:19px;cursor:pointer}
+.aviso-btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
 </style>
 </head>
 <body>
+<input type="checkbox" id="aviso" class="aviso-chk" tabindex="-1" aria-hidden="true">
+<div class="aviso" role="alertdialog" aria-modal="true" aria-labelledby="aviso-t" aria-describedby="aviso-d">
+  <label for="aviso" class="aviso-fundo" aria-hidden="true"></label>
+  <div class="aviso-caixa">
+    <p class="aviso-sel">Atenção</p>
+    <h2 id="aviso-t">As compras ainda não terminaram</h2>
+    <p id="aviso-d">O valor total ainda não foi fechado. Faltam as compras do Hortifruti, então o total e o valor por pessoa ainda vão mudar.</p>
+    <label for="aviso" class="aviso-btn" role="button" tabindex="0" onkeydown="(event.key==='Enter'||event.key===' ')&&(event.preventDefault(),this.click())">Entendi</label>
+  </div>
+</div>
 <div class="luzes" aria-hidden="true"><svg viewBox="0 0 720 60" preserveAspectRatio="xMidYMin slice"><path class="fio" d="M0 8 Q36 36 72 8 M72 8 Q108 36 144 8 M144 8 Q180 36 216 8 M216 8 Q252 36 288 8 M288 8 Q324 36 360 8 M360 8 Q396 36 432 8 M432 8 Q468 36 504 8 M504 8 Q540 36 576 8 M576 8 Q612 36 648 8 M648 8 Q684 36 720 8"/><g class="l"><rect class="soq" x="19.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="21.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="21.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="48.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="50.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="50.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="91.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="93.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="93.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="120.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="122.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="122.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="163.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="165.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="165.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="192.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="194.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="194.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="235.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="237.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="237.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="264.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="266.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="266.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="307.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="309.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="309.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="336.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="338.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="338.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="379.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="381.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="381.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="408.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="410.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="410.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="451.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="453.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="453.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="480.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="482.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="482.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="523.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="525.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="525.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="552.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="554.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="554.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g><g class="l"><rect class="soq" x="595.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="597.6" cy="32.8" r="11" fill="#ff5a6e"/><ellipse cx="597.6" cy="32.8" rx="5.2" ry="7" fill="#ff5a6e"/></g><g class="l"><rect class="soq" x="624.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="626.4" cy="32.8" r="11" fill="#f6c453"/><ellipse cx="626.4" cy="32.8" rx="5.2" ry="7" fill="#f6c453"/></g><g class="l"><rect class="soq" x="667.4" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="669.6" cy="32.8" r="11" fill="#cfe9ff"/><ellipse cx="669.6" cy="32.8" rx="5.2" ry="7" fill="#cfe9ff"/></g><g class="l"><rect class="soq" x="696.2" y="20.8" width="4.4" height="5" rx="1"/><circle class="halo" cx="698.4" cy="32.8" r="11" fill="#ff9a3d"/><ellipse cx="698.4" cy="32.8" rx="5.2" ry="7" fill="#ff9a3d"/></g></svg></div>
 <main>
 <header class="topo">
@@ -218,9 +247,9 @@ h1{
     <li class="sub"><span>RP Descartáveis</span><i class="d"></i><b>15,45</b></li>
     <li class="g"><span><em class="m s3"></em>Mercado</span><i class="d"></i><b>400,01</b></li>
   </ul>
-  <p class="total"><span>Total pago</span><b><small>R$</small> 851,51</b></p>
+  <p class="total"><span>Total pago até agora</span><b><small>R$</small> 851,51</b></p>
   <p class="porpessoa"><span>Por pessoa</span><b><small>R$</small> 77,41</b><em>851,51 ÷ 11 pessoas</em></p>
-  <p class="pe">Hortifruti ainda não entrou na conta.</p>
+  <p class="pe"><b>Valor parcial:</b> o Hortifruti ainda não entrou na conta, então o total e o valor por pessoa vão subir.</p>
 </section>
 
 <section class="bloco" aria-labelledby="quem">
@@ -312,7 +341,7 @@ h1{
     <li>Azeite e biscoito de maisena: comprou 2 de cada, lista tinha 1.</li>
     <li>Papel toalha: 1 unidade de 120 folhas, lista pedia 1 pacote com 2 rolos.</li>
     <li>Travessas de alumínio: 9 compradas, lista tinha 10.</li>
-    <li>Azeitona preta: o cupom diz "inteira", a lista pedia sem caroço.</li>
+    <li>Azeitona preta: o cupom diz “inteira”, a lista pedia sem caroço.</li>
     <li>Queijo minas de R$ 13,34 (0,534 kg) é de fora e foi abatido da conta.</li>
   </ul>
 </section>
